@@ -1,4 +1,29 @@
-# GitHub Repository Bootstrap
+# TeamGrowthBeacon
+
+**Status: candidate — product readiness is deferred.**
+
+TeamGrowthBeacon is a proposed manager and team-development companion for turning feedback, goals, difficult conversations, conflict, and performance signals into practical employee-growth plans and structured follow-up. Its intended role is to support thoughtful coaching—not to automate employment decisions or replace accountable managers and HR professionals.
+
+This repository is a prepared engineering foundation only. It does not currently ingest workplace feedback, assess employee performance, generate development plans, or integrate with HR systems. No employer, team workflow, employee dataset, validated coaching framework, or production integration is connected.
+
+## Product readiness boundary
+
+Product implementation remains deferred until the project has:
+- A named accountable owner and direct evidence for distinct managers, employees, HR, and organizational buyer workflows.
+- A defined coaching model and clear separation from performance management, formal evaluation, and employment decision systems.
+- A lawful and transparent purpose for any employee data, with privacy, notice/consent where required, minimization, access controls, retention/deletion, export, and audit.
+- Confidentiality boundaries for feedback, conflict reports, sensitive conversations, and manager notes, including protection from unauthorized employer-wide access.
+- Bias/fairness analysis across language, role, seniority, culture, disability, and other relevant contexts.
+- Human oversight and contestability; no automated hiring, promotion, compensation, discipline, or termination recommendations.
+- Clear separation between developmental coaching suggestions and factual claims about employee performance.
+- Permissioned evaluation fixtures, human-reviewed coaching quality, safety/escalation handling, reproducible tests, and security review.
+- Evidence of non-overlap with communication, competency-evidence, speech, language, and AI-evaluation capabilities, plus an approved distribution/support/naming strategy.
+
+**Naming status:** TeamGrowthBeacon is provisional and not legally or commercially cleared.
+
+Do not use this repository to rank employees or make employment decisions. No employee-performance validity, productivity uplift, fairness certification, or workforce outcome is claimed.
+
+---
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
